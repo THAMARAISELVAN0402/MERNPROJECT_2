@@ -1,0 +1,31 @@
+.vk-award-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--vk-line);
+}
+
+.vk-award-row {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 1.4rem;
+  padding: 1rem 0.2rem;
+  border-bottom: 1px solid var(--vk-line);
+  align-items: baseline;
+}
+
+.vk-award-row:hover { background: rgba(255,255,255,0.02); }
+
+.vk-award-year {
+  font-family: var(--font-body);
+  color: var(--vk-amber);
+  font-weight: 700;
+}
+
+.vk-award-name {
+  font-size: 0.98rem;
+}
+
+@media (max-width: 600px) {
+  .vk-award-row { grid-template-columns: 56px 1fr; gap: 0.8rem; }
+}

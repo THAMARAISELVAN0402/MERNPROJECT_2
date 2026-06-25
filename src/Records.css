@@ -1,0 +1,38 @@
+.vk-records-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.vk-record-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.vk-record-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--vk-amber);
+}
+
+.vk-record-card h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+}
+
+.vk-record-card p {
+  margin: 0;
+  color: var(--vk-grey);
+  line-height: 1.55;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 900px) {
+  .vk-records-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .vk-records-grid { grid-template-columns: 1fr; }
+}

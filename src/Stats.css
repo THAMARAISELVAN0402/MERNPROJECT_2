@@ -1,0 +1,73 @@
+.vk-tabs {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1.6rem;
+  flex-wrap: wrap;
+}
+
+.vk-tab {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  text-transform: none;
+  letter-spacing: 0;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: var(--vk-white);
+  padding: 0.7rem 1.25rem;
+  border-radius: 18px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.vk-tab:hover { color: var(--vk-amber); border-color: rgba(255,255,255,0.18); transform: translateY(-1px); }
+
+.vk-tab.is-active {
+  background: rgba(183,75,79,0.95);
+  color: var(--vk-white);
+  border-color: rgba(183,75,79,0.95);
+}
+
+.vk-scoreboard {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border: 1px solid rgba(246,241,237,0.16);
+  border-radius: 24px;
+  overflow: hidden;
+  background: rgba(255,239,229,0.10);
+}
+
+.vk-score-cell {
+  padding: 1.6rem 1rem;
+  text-align: center;
+  border-right: 1px solid var(--vk-line);
+}
+
+.vk-score-cell:last-child { border-right: none; }
+
+.vk-score-value {
+  font-family: var(--font-body);
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--vk-amber);
+}
+
+.vk-score-label {
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--vk-grey);
+}
+
+.vk-note {
+  margin-top: 1.2rem;
+  font-size: 0.8rem;
+  color: var(--vk-grey);
+  font-style: italic;
+}
+
+@media (max-width: 700px) {
+  .vk-scoreboard { grid-template-columns: repeat(2, 1fr); }
+  .vk-score-cell:nth-child(2n) { border-right: none; }
+  .vk-score-cell { border-bottom: 1px solid var(--vk-line); }
+}
